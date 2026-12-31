@@ -8,6 +8,11 @@ I'm an aspiring Python Full Stack Developer and a B.Tech graduate in Electronics
 
 Kumbakonam, India · Open to entry-level roles · Python · Django · React · MySQL
 
+### FLAGSHIP PROJECT
+
+**[CHITTI — Autonomous AI Voice Assistant](https://github.com/sibikannan003/CHITTI-Robot)** · built with [@abishek-tr21](https://github.com/abishek-tr21)
+A voice assistant that wakes on its own custom-trained wake word, then runs a Wait → Listen → Think → Speak loop: Sarvam AI speech-to-text for listening, OpenAI GPT-4o mini for reasoning and Piper TTS for speaking. It can read the latest news, read and send emails, search the web, and follow faces with OpenCV.
+
 ### WEB DEVELOPMENT
 
 **BusinessPro — Modern Business School Website**
@@ -21,7 +26,7 @@ A business landing page with a navigation bar, hero section, call-to-action butt
 
 ### MACHINE LEARNING
 
-**Autoimmune Skin Disease Prediction Using CNNs**
+**[Autoimmune Skin Disease Prediction Using CNNs](https://github.com/sibikannan003/Autoimmune-Skin-Disease-DL)** · built with [@abishek-tr21](https://github.com/abishek-tr21)
 Built and trained several CNN models in Python and MATLAB on a five-class medical image dataset, then turned them into a real-time web app where users upload an image and get a prediction. Added model interpretability to show which parts of the image drove each prediction.
 
 ### EXPERIENCE
